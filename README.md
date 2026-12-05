@@ -67,13 +67,14 @@ To conduct the open circuit and load test on a D.C. shunt generator and to obtai
 Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee) D.C. machine experiment and paste screenshots showing the circuit, meter readings and plotted characteristics.
 
 ### A. Open circuit test – simulation
+<img width="1480" height="731" alt="Screenshot 2026-12-05 201803" src="https://github.com/user-attachments/assets/3b608034-64d0-4f70-a062-245999d98672" />
 
-<img width="720" height="1280" alt="im1" src="https://github.com/user-attachments/assets/c2d97cc9-f830-4dab-8f8f-963203febe55" />
+
 
 **Figure 2:** Virtual Lab simulation – open circuit test
 
 ### B. Load test – simulation
-<img width="720" height="1280" alt="im2" src="https://github.com/user-attachments/assets/9067a88d-b9d9-4231-9cac-c8a3642624b9" />
+<img width="1485" height="757" alt="Screenshot 2026-12-05 201826" src="https://github.com/user-attachments/assets/45c435af-5997-403d-b492-66d1e1bb9532" />
 
 **Figure 3:** Virtual Lab simulation – load test
 
@@ -81,12 +82,13 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 ### A. Open circuit test
 
-<img width="1480" height="731" alt="Screenshot 2026-12-05 201803" src="https://github.com/user-attachments/assets/3b608034-64d0-4f70-a062-245999d98672" />
+<img width="720" height="1280" alt="im3" src="https://github.com/user-attachments/assets/0b191404-cbaa-486f-875f-4e9176408862" />
 
 
 ### B. Load test
 
-<img width="1485" height="757" alt="Screenshot 2026-12-05 201826" src="https://github.com/user-attachments/assets/45c435af-5997-403d-b492-66d1e1bb9532" />
+
+<img width="901" height="1280" alt="im4" src="https://github.com/user-attachments/assets/8aab81e3-e923-4ce9-a1ee-4f0f3d0f94b0" />
 
 
 ## FORMULA
